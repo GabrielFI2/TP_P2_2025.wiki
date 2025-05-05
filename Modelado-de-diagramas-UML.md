@@ -1,3 +1,3 @@
-# -diagrama de casos de uso
+# diagrama de casos de uso
 # Diagrama de Clases
 # Diagrama de secuencia 
