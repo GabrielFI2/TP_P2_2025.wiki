@@ -14,4 +14,4 @@
 
 -El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre.
 
-Requerimientos no funcionales
+# 🔒Requerimientos no funcionales
