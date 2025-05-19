@@ -1,4 +1,4 @@
-# diagrama de casos de uso
+# Diagrama de casos de uso
 ![image](https://github.com/user-attachments/assets/349fe25c-a907-44f5-9d22-3d87ede0d66b)
 
 # Diagrama de Clases
